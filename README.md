@@ -4,6 +4,16 @@
 
 **플레이:** https://sigco3111.github.io/timberfall-ko/ (WebGPU 필요)
 
+[![Timberfall 한국어판](screenshots/title.png)](https://sigco3111.github.io/timberfall-ko/)
+
+## 스크린샷
+
+화면은 한글화된 HUD와 메뉴를 렌더링한 것입니다. 제작 환경에서 WebGPU를 쓸 수 없어 3D 장면은 담지 못했습니다.
+
+| 시작 화면 | 플레이 HUD | 결과 화면 |
+|---|---|---|
+| ![시작](screenshots/title.png) | ![HUD](screenshots/play.png) | ![결과](screenshots/end.png) |
+
 ## 소개
 
 모든 기둥, 들보, 벽돌, 널빤지, 유리, 돌이 GPU에서 계산되는 실제 강체이고 서로 용접되어 있는 철거 게임입니다. 지지대를 잃은 구조물은 처지고, 갈라지고, 무너집니다.

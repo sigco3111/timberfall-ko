@@ -63,7 +63,7 @@ const CSS = `
 #card li::before { content: ''; position: absolute; left: 4px; top: 7px; width: 9px; height: 9px; border-radius: 2px; background: var(--amber); transform: rotate(45deg); }
 #card li b { color: var(--amber); font-weight: 600; }
 #card .keys { font-size: 12.5px; color: var(--dim); line-height: 1.7; margin-bottom: 18px; }
-#card .keys kbd { display: inline-block; padding: 0 6px; border-radius: 4px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); font: 600 11.5px Inter, sans-serif; color: var(--ink); }
+#card .keys kbd { display: inline-block; padding: 0 6px; border-radius: 4px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); font: 600 11.5px Inter, 'Noto Sans KR', sans-serif; color: var(--ink); }
 #card .go { display: flex; gap: 10px; align-items: center; }
 #card button { font: 700 20px 'Barlow Condensed', 'Noto Sans KR', sans-serif; text-transform: uppercase; letter-spacing: 0.06em; padding: 11px 26px; border-radius: 10px; border: none; background: var(--amber); color: #1d140a; cursor: pointer; }
 #card button.alt { background: rgba(255,255,255,0.1); color: var(--ink); border: 1px solid var(--edge); }

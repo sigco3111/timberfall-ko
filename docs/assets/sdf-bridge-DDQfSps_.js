@@ -1,4 +1,4 @@
-import{SdfSpatialBroadphase as e,a as t,c as n,i as r,n as i,o as a,r as o,s,sdfBroadphaseOptions as c,t as l}from"./sdf-broadphase-Ez46n5f0.js";import{a as u,c as d,i as f,o as p,s as m}from"./index-DxNyyzv2.js";var h=(e=5)=>`
+import{SdfSpatialBroadphase as e,a as t,c as n,i as r,n as i,o as a,r as o,s,sdfBroadphaseOptions as c,t as l}from"./sdf-broadphase-BGRwxnsS.js";import{a as u,c as d,i as f,o as p,s as m}from"./index-DGphJGaj.js";var h=(e=5)=>`
 struct Point { x: vec4f, normal: vec4f, anchorA: vec4f, anchorB: vec4f, flags: vec4u, ellipsoidA: vec4f, ellipsoidB: vec4f }
 struct Result { identity: vec4u, stats: vec4u, points: array<Point,${e}> }
 @group(0) @binding(0) var<storage,read> source: array<Result>;

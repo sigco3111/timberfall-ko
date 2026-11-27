@@ -9,7 +9,7 @@
 		added: '원작: https://patch.gg/games/blendi/timberfall',
 	};
 	const root = document.createElement('div');
-	root.style.cssText = 'position:fixed;left:10px;bottom:10px;z-index:2147483647;pointer-events:none;font:13px/1.4 system-ui,sans-serif;color:#eef';
+	root.style.cssText = 'position:fixed;left:10px;bottom:10px;z-index:2147483647;pointer-events:none;font:13px/1.4 system-ui,'Noto Sans KR',sans-serif;color:#eef';
 	const btn = document.createElement('button');
 	btn.type = 'button';
 	btn.textContent = 'i';
