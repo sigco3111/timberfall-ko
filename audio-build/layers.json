@@ -1,0 +1,218 @@
+[
+ {
+  "name": "wood_snap",
+  "take": 1,
+  "kind": "oneshot",
+  "source": "2019/Matt Script - You Me & Debris/wood_breaking_cracking_snapping_breaking_peeling_bones_break_snap_crack_13.wav",
+  "cut": [
+   0.1,
+   1.2
+  ],
+  "gainDb": 6.1,
+  "after": {
+   "peakDb": -2.1,
+   "truePeakDb": -1.7,
+   "rmsDb": -26.6,
+   "lufsMmax": -20.1,
+   "duration": 1.15
+  }
+ },
+ {
+  "name": "wood_snap",
+  "take": 2,
+  "kind": "oneshot",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - DESIGNED - WOOD Break Small.wav",
+  "cut": [
+   1.65,
+   1.6
+  ],
+  "gainDb": 4.7,
+  "after": {
+   "peakDb": -0.6,
+   "truePeakDb": -0.5,
+   "rmsDb": -12.7,
+   "lufsMmax": -13.3,
+   "duration": 1.6
+  }
+ },
+ {
+  "name": "wood_snap",
+  "take": 3,
+  "kind": "oneshot",
+  "source": "2019/InspectorJ - Wooden Fence Destruction/Destruction_Wooden_2.wav",
+  "cut": [
+   0.1,
+   1.5
+  ],
+  "gainDb": -0.5,
+  "after": {
+   "peakDb": -1.2,
+   "truePeakDb": -0.6,
+   "rmsDb": -18.8,
+   "lufsMmax": -11.1,
+   "duration": 1.5
+  }
+ },
+ {
+  "name": "wood_snap",
+  "take": 4,
+  "kind": "oneshot",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - DESIGNED - WOOD Break Small.wav",
+  "cut": [
+   16.8,
+   1.6
+  ],
+  "gainDb": 3.1,
+  "after": {
+   "peakDb": -1.1,
+   "truePeakDb": -0.9,
+   "rmsDb": -14.3,
+   "lufsMmax": -12.4,
+   "duration": 1.6
+  }
+ },
+ {
+  "name": "beam_drop",
+  "take": 1,
+  "kind": "oneshot",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - CK - BEAM Wood Ceiling Drop On Concrete.wav",
+  "cut": [
+   0.9,
+   1.8
+  ],
+  "gainDb": 4.3,
+  "after": {
+   "peakDb": -1.6,
+   "truePeakDb": -1.6,
+   "rmsDb": -19.2,
+   "lufsMmax": -14.2,
+   "duration": 1.8
+  }
+ },
+ {
+  "name": "beam_drop",
+  "take": 2,
+  "kind": "oneshot",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - CK - BEAM Wood Ceiling Drop On Concrete.wav",
+  "cut": [
+   2.8,
+   2
+  ],
+  "gainDb": 2.2,
+  "after": {
+   "peakDb": -1.5,
+   "truePeakDb": -1.3,
+   "rmsDb": -13.4,
+   "lufsMmax": -11.6,
+   "duration": 2
+  }
+ },
+ {
+  "name": "beam_drop",
+  "take": 3,
+  "kind": "oneshot",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - CK - BEAM Wood Ceiling Drop On Concrete.wav",
+  "cut": [
+   5.75,
+   2
+  ],
+  "gainDb": 1.8,
+  "after": {
+   "peakDb": -1.6,
+   "truePeakDb": -1.4,
+   "rmsDb": -16.1,
+   "lufsMmax": -11.3,
+   "duration": 2
+  }
+ },
+ {
+  "name": "glass_break",
+  "take": 1,
+  "kind": "oneshot",
+  "source": "2017/Chris Skyes - Shards Broken Glass/Window,Small,Crack,Medium Impact,Bright.wav",
+  "cut": [
+   0.3,
+   0.8
+  ],
+  "gainDb": 19.2,
+  "after": {
+   "peakDb": -1.8,
+   "truePeakDb": -1.7,
+   "rmsDb": -19.7,
+   "lufsMmax": -15.3,
+   "duration": 0.8
+  }
+ },
+ {
+  "name": "glass_break",
+  "take": 2,
+  "kind": "oneshot",
+  "source": "2019/Airborne Sound - Elements Glass/Glass,Plate Glass,Thick,Break,Topple,Schoeps.wav",
+  "cut": [
+   0.25,
+   2.6
+  ],
+  "gainDb": 6.2,
+  "after": {
+   "peakDb": -1.2,
+   "truePeakDb": -1.2,
+   "rmsDb": -27.9,
+   "lufsMmax": -17.2,
+   "duration": 2.6
+  }
+ },
+ {
+  "name": "glass_break",
+  "take": 3,
+  "kind": "oneshot",
+  "source": "2017/Chris Skyes - Shards Broken Glass/Window,Small,Break,Medium Impact,Large Amount of Clinking Pieces.wav",
+  "cut": [
+   0,
+   1.6
+  ],
+  "gainDb": -0.1,
+  "after": {
+   "peakDb": -1.1,
+   "truePeakDb": -1,
+   "rmsDb": -20.7,
+   "lufsMmax": -12.7,
+   "duration": 1.38
+  }
+ },
+ {
+  "name": "strain",
+  "take": 1,
+  "kind": "tail",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - DESIGNED - MINE SHAFT Wood Metal Stress Very Long 06.wav",
+  "cut": [
+   2.4,
+   3.5
+  ],
+  "gainDb": 8.8,
+  "after": {
+   "peakDb": -2,
+   "truePeakDb": -2,
+   "rmsDb": -16.4,
+   "lufsMmax": -14.5,
+   "duration": 3.5
+  }
+ },
+ {
+  "name": "strain",
+  "take": 2,
+  "kind": "tail",
+  "source": "2019/Rock The Speakerbox - Broken/BROKEN - DESIGNED - MINE SHAFT Wood Metal Stress Very Long 06.wav",
+  "cut": [
+   8,
+   3.5
+  ],
+  "gainDb": 5.5,
+  "after": {
+   "peakDb": -2.7,
+   "truePeakDb": -2.7,
+   "rmsDb": -17.1,
+   "lufsMmax": -15.7,
+   "duration": 3.5
+  }
+ }
+]

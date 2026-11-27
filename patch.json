@@ -1,0 +1,15 @@
+{
+  "project": "blendi/timberfall",
+  "version": "0.4.1",
+  "channel": "public",
+  "files": "dist",
+  "recipe": {
+    "mode": "browser",
+    "launch": { "kind": "browser", "entry": "index.html", "component": "main" },
+    "components": [{ "id": "main", "file": "", "kind": "main", "label": "Main files" }],
+    "test": {
+      "checks": ["webgpu", "welds-break", "collapse", "score", "frame-rate"],
+      "minutes": 1
+    }
+  }
+}

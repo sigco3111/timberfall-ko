@@ -1,0 +1,13 @@
+import { launch, watch } from './lib.mjs';
+const browser = await launch();
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+const w = watch(page, 'http://127.0.0.1:5341/');
+await page.goto('http://127.0.0.1:5341/');
+await page.waitForSelector('#start', { timeout: 90000 });
+await page.waitForTimeout(1500);
+await page.screenshot({ path: 'shots/tmp/title.png' });
+await page.click('#start');
+await page.waitForTimeout(1500);
+await page.screenshot({ path: 'shots/tmp/started.png' });
+console.log(await page.evaluate(() => window.__game.stats()), w.errors);
+await browser.close();
